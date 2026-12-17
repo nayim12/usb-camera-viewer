@@ -1,0 +1,15 @@
+[Unit]
+Description=Camera web page on port 8080
+After=network.target
+
+[Service]
+User=radxa
+WorkingDirectory=/home/radxa
+ExecStart=/usr/bin/python3 /home/radxa/camera-web.py 8080
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

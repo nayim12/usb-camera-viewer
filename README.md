@@ -88,3 +88,7 @@ The camera's full speed goes into recordings and to the web page. The window dra
 In short tests of 6 to 11 seconds, recordings lost no pictures at 4K 30 fps, 1080p 120 fps and 720p 240 fps. 4K needs about 1.3 GB per minute in a dark scene, and more in bright light.
 
 On the web page, 4K at 30 fps needs up to 140 Mbit/s. A slower connection skips pictures instead of falling behind.
+
+## Licence
+
+[MIT](LICENSE): you may use, change and share this, also commercially, if you keep the licence text. There is no warranty.

@@ -74,7 +74,7 @@ This does not work if the path of the folder contains spaces.
 
 The program has extra functions for one camera, the OPENAICAM with USB id `2b16:6689`, version 11.13: exposure and gain by hand, speeds between the listed ones, and "Full auto", which slows the pictures down when it is dark. For this it changes settings of the sensor over USB while it runs. These changes are temporary.
 
-My camera runs a firmware that I modified for higher speeds, for example 1080p at 120 fps and 720p at 240 fps. That firmware is **not** in this repository, because it is based on the manufacturer's. A camera with the original firmware has the same id and does not offer all these speeds. I have not tested the current program with it.
+My camera runs a firmware that I modified for higher speeds, for example 1080p at 120 fps and 720p at 240 fps. The tools to make it from your own camera's firmware are in [imx577-usb-camera-firmware](https://github.com/nayim12/imx577-usb-camera-firmware). The finished firmware is not published, because it is based on the manufacturer's. A camera with the original firmware has the same id and does not offer all these speeds. I have not tested the current program with it.
 
 ## Speed on the Cubie A7Z
 
